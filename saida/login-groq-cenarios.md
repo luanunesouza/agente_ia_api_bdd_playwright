@@ -1,0 +1,3 @@
+- **Cenário positivo:** login com e‑mail e senha válidos.
+- **Cenários negativos:** e‑mail em formato inválido; senha com menos de 8 caracteres; credenciais incorretas exibindo mensagem de erro.
+- **Caso de borda:** bloqueio do botão após 3 tentativas inválidas e desbloqueio após 30 segundos.
